@@ -1,0 +1,58 @@
+/**
+ * Three cohesive sunlit / golden-hour / shower broadcast lighting & turf plates.
+ */
+export const WEATHER_PLATES = {
+  afternoon: {
+    id: 'afternoon',
+    label: 'Afternoon Sun',
+    skyTop: '#7FB2D8',
+    skyHorizon: '#DCE9DF',
+    sunTint: 'rgba(255, 241, 200, 0.20)',
+    turfLight: '#3C9354',
+    turfDark: '#2F8046',
+    turfBorder: '#266C3B',
+    standShadow: 'rgba(22, 34, 42, 0.17)',
+    chalk: '#FAF4E6',
+    paper: '#F4EBDC',
+    paperBorder: '#D4C5AA',
+    ink: '#1B2430',
+    ballRollFriction: 0.986,
+    rainCount: 0,
+  },
+  goldenHour: {
+    id: 'goldenHour',
+    label: 'Golden Hour',
+    skyTop: '#56789E',
+    skyHorizon: '#F1C894',
+    sunTint: 'rgba(255, 198, 118, 0.24)',
+    turfLight: '#469049',
+    turfDark: '#367A3D',
+    turfBorder: '#296333',
+    standShadow: 'rgba(28, 26, 38, 0.22)',
+    chalk: '#FFF7E8',
+    paper: '#F4EBDC',
+    paperBorder: '#D4C5AA',
+    ink: '#1B2430',
+    ballRollFriction: 0.986,
+    rainCount: 0,
+  },
+  passingShower: {
+    id: 'passingShower',
+    label: 'Passing Shower',
+    skyTop: '#546E84',
+    skyHorizon: '#A8BFC7',
+    sunTint: 'rgba(182, 212, 224, 0.14)',
+    turfLight: '#2E7E4C',
+    turfDark: '#246B3F',
+    turfBorder: '#1D5734',
+    standShadow: 'rgba(16, 26, 34, 0.22)',
+    chalk: '#F2F4EC',
+    paper: '#F4EBDC',
+    paperBorder: '#D4C5AA',
+    ink: '#1B2430',
+    ballRollFriction: 0.991,
+    rainCount: 95,
+  },
+};
+
+export const WEATHER_ORDER = ['afternoon', 'goldenHour', 'passingShower'];
