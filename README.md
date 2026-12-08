@@ -1,6 +1,12 @@
 # CHALKLINE
 
+[![make.fun · best-soccer-game-20261207-1600](https://make.fun/badge/best-soccer-game-20261207-1600.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+[![rank](https://make.fun/badge/best-soccer-game-20261207-1600/butayarodomo/chalkline-soccer/rank.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+[![reward](https://make.fun/badge/best-soccer-game-20261207-1600/butayarodomo/chalkline-soccer/reward.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+
 > **Shape the move · Trap the press · Rise into the roof.**
+
+Built for the [`Make the best soccer game`](https://make.fun/bounty/best-soccer-game-20261207-1600) bounty on [make.fun](https://make.fun).
 
 An original, offline 3D broadcast-perspective tactical 7v7 soccer game built with zero external dependencies, pure Canvas2D 3D projection, 120 Hz ball & spring-mesh net physics, coordinated Press Trap AI, and procedural Web Audio.
 
